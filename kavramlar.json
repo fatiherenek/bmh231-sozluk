@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "terim": "Ajax",
+    "kategori": "Web / Ağ",
+    "ozet": "Sayfanın tamamını yeniden yüklemeden arka planda sunucuyla veri alışverişi yaparak arayüzü güncelleme yaklaşımı.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/AJAX"
+  },
+  {
+    "id": 2,
+    "terim": "API",
+    "kategori": "Mimari / Entegrasyon",
+    "ozet": "Bir yazılım bileşeninin veya servisin işlevlerini ve verilerini tanımlı arayüz üzerinden başka yazılımlara açan yapı.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/API"
+  },
+  {
+    "id": 3,
+    "terim": "Accessibility",
+    "kategori": "Arayüz / Erişilebilirlik",
+    "ozet": "Web sitelerinin ve uygulamalarının engelli bireyler dahil herkes tarafından algılanabilir, anlaşılabilir ve kullanılabilir olması.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Accessibility"
+  },
+  {
+    "id": 4,
+    "terim": "Algorithm",
+    "kategori": "Bilgisayar Bilimi",
+    "ozet": "Belirli bir problemi çözmek veya bir görevi tamamlamak için izlenen sonlu, net ve sıralı adımlar dizisi.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Algorithm"
+  },
+  {
+    "id": 5,
+    "terim": "Cache",
+    "kategori": "Performans / Ağ",
+    "ozet": "Sık erişilen verilerin daha sonraki isteklerde çok daha hızlı sunulabilmesi için geçici olarak saklandığı bellek/önbellek katmanı.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Cache"
+  },
+  {
+    "id": 6,
+    "terim": "CDN",
+    "kategori": "Ağ / Altyapı",
+    "ozet": "Statik ve dinamik içerikleri kullanıcıya coğrafi olarak en yakın sunuculardan ulaştırarak gecikmeyi azaltan dağıtık ağ yapısı.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/CDN"
+  },
+  {
+    "id": 7,
+    "terim": "Cookie",
+    "kategori": "HTTP / Tarayıcı",
+    "ozet": "Sunucu tarafından tarayıcıya gönderilen ve sonraki isteklerde oturum veya tercih bilgisi taşımak için saklanan küçük veri parçası.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Cookie"
+  },
+  {
+    "id": 8,
+    "terim": "DOM",
+    "kategori": "HTML / Tarayıcı",
+    "ozet": "HTML veya XML belgesinin tarayıcı içinde düğümlerden oluşan ağaç temsili; betiklerin belge yapısını ve içeriğini değiştirmesini sağlar.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/DOM"
+  },
+  {
+    "id": 9,
+    "terim": "Fetch",
+    "kategori": "Web API / Ağ",
+    "ozet": "Ağ üzerinden kaynak veya veri istemek için kullanılan modern, Promise tabanlı tarayıcı API'si.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Fetch"
+  },
+  {
+    "id": 10,
+    "terim": "HTTP",
+    "kategori": "Ağ Protokolü",
+    "ozet": "İstemci ile sunucu arasında hipermetin ve web kaynaklarının taşınmasını sağlayan temel uygulama katmanı protokolü.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/HTTP"
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "kategori": "Veri Formatı",
+    "ozet": "Anahtar-değer çiftleri ve dizilerle yapılandırılmış, insan tarafından okunabilir ve sistemler arası veri aktarımında yaygın kullanılan metin biçimi.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/JSON"
+  },
+  {
+    "id": 12,
+    "terim": "Latency",
+    "kategori": "Ağ / Performans",
+    "ozet": "Bir isteğin kaynaktan çıkıp hedefine ulaşması ve yanıtın geri dönmesi arasında geçen zaman gecikmesi.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Latency"
+  },
+  {
+    "id": 13,
+    "terim": "PWA",
+    "kategori": "Web Uygulaması",
+    "ozet": "Web teknolojileriyle geliştirilen ancak önbellekleme, çevrimdışı çalışma ve yüklenebilirlik gibi yerel uygulama özellikleri sunan yapı.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Progressive_web_app"
+  },
+  {
+    "id": 14,
+    "terim": "Semantic HTML",
+    "kategori": "HTML / Yapı",
+    "ozet": "İçeriğin yalnızca görünümünü değil, taşıdığı anlamı ve rolünü ifade eden etiketlerin (header, nav, main, footer gibi) kullanılması.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Semantics"
+  },
+  {
+    "id": 15,
+    "terim": "XHR",
+    "kategori": "Web API / Ağ",
+    "ozet": "Tarayıcı betiklerinden sunucuya eşzamansız HTTP istekleri göndermek ve yanıt almak için kullanılan XMLHttpRequest nesnesi.",
+    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/XHR"
+  }
+]
