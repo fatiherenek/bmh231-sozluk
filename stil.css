@@ -29,7 +29,7 @@ header p {
   margin: 4px 0;
 }
 
-nav {
+.filtre-cubugu {
   background-color: #fbf7f2;
   padding: 16px;
   border: 1px solid #d8c7b2;
@@ -41,7 +41,7 @@ nav {
   gap: 10px;
 }
 
-nav input[type="search"] {
+.filtre-cubugu input[type="search"]
   padding: 8px 10px;
   border: 1px solid #8c6d53;
   border-radius: 6px;
@@ -50,7 +50,7 @@ nav input[type="search"] {
   max-width: 100%;
 }
 
-nav button {
+.filtre-cubugu button
   padding: 8px 12px;
   border: 1px solid #9c7a5c;
   border-radius: 6px;
