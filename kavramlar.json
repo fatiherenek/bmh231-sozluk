@@ -198,5 +198,21 @@
     "hafta": 10,
     "tanim": "Sayfa içeriğinin istek geldiğinde sunucuda hazırlanıp hazır HTML olarak gönderilmesi.",
     "ornek": "Sayfa kaynağında metinlerin ilk gelen HTML belgesi içinde doğrudan görünmesi."
+  },
+  {
+    "id": 26,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "İstemcinin sunucudaki verilere HTTP istekleriyle standart biçimde erişip işlem yapmasını sağlayan arayüz.",
+    "ornek": "Bir web sayfasının kullanıcı listesini çekmek için sunucuya GET isteği atması."
+  },
+  {
+    "id": 27,
+    "terim": "Sunucu Tarafı Mantığı",
+    "ingilizce": "Backend Logic",
+    "hafta": 11,
+    "tanim": "Veritabanı işlemleri, yetkilendirme ve iş kurallarının kullanıcının göremediği arka planda çalışması.",
+    "ornek": "Giriş formundan gelen bilgilerin sunucuda kontrol edilip onaylandıktan sonra sayfanın açılması."
   }
 ]
