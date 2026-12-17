@@ -1,11 +1,9 @@
-# BMH231 – Web Sözlüğü ve İnceleme Deposu (`bmh231-sozluk`)
+# BMH231 – Kavram Sözlüğü (bmh231-sozluk)
 
-Bu depo, BMH231 dersi ödev kapsamında incelenen web sitelerine ilişkin notları ve MDN Web Docs sözlüğünden seçilen 15 kavramı içeren `kavramlar.json` dosyasını barındırır.
+**Ad Soyad:** Fatih Eren Ekinci
+**Öğrenci No:** 16008125051
 
-## İncelenen siteler
-1. **Yozgat Bozok Üniversitesi (`https://bozok.edu.tr`)**
-2. **MDN Web Docs Glossary (`https://developer.mozilla.org/en-US/docs/Glossary`)**
+Bu depo, BMH231 Web Programlama dersindeki kavramları kendi cümlelerimle açıkladığım, ileride GitHub Pages'te yayınlayacağım Kavram Sözlüğü projesinin altyapısıdır.
 
-## Depo içeriği
-- `kavramlar.json`: MDN Web Docs sözlüğünden seçilmiş 15 kavramın tanım ve kaynak bilgilerini içeren JSON veri dosyası.
-- `README.md`: Depo kapsamı ve içerik açıklaması.
+## İçerik
+- `kavramlar.json`: Ders haftalarına (3, 4, 5, 6, 7, 9, 10) göre dağılmış 25 kavramın terim, İngilizce karşılık, hafta, tanım ve örnek bilgilerini içeren JSON dosyası.
