@@ -1,107 +1,202 @@
 [
   {
     "id": 1,
-    "terim": "Ajax",
-    "kategori": "Web / Ağ",
-    "ozet": "Sayfanın tamamını yeniden yüklemeden arka planda sunucuyla veri alışverişi yaparak arayüzün ilgili kısmını güncelleyen yaklaşım.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/AJAX"
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Akılda tutulan alan adlarını sunucuların kullandığı IP adreslerine çeviren sistem.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazdığımda adresin önce sunucu IP'sine çözümlenmesi bu sistemle çalışıyor."
   },
   {
     "id": 2,
-    "terim": "API",
-    "kategori": "Mimari / Entegrasyon",
-    "ozet": "Bir yazılımın işlevlerini ve verilerini tanımlı arayüz ve kurallar üzerinden başka yazılımlarla paylaşmasını sağlayan yapı.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/API"
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucu arasında istek ve yanıt mesajlarının nasıl taşınacağını belirleyen protokol.",
+    "ornek": "MDN sözlüğünü açarken tarayıcının sunucuya istek gönderip sayfa içeriğini geri alması."
   },
   {
     "id": 3,
-    "terim": "Accessibility",
-    "kategori": "Arayüz / Erişilebilirlik",
-    "ozet": "Web sayfalarının ve uygulamalarının engelli kullanıcılar dahil herkes tarafından algılanabilir, anlaşılabilir ve kullanılabilir olması.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Accessibility"
+    "terim": "Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun gelen isteğe verdiği cevabın sonucunu gösteren üç haneli sayı.",
+    "ornek": "Network sekmesinde whoami isteğinin yanında 200 görünmesi isteğin başarılı döndüğünü gösteriyor."
   },
   {
     "id": 4,
-    "terim": "Algorithm",
-    "kategori": "Bilgisayar Bilimi",
-    "ozet": "Belirli bir problemi çözmek veya bir görevi tamamlamak için izlenen sonlu, net ve sıralı adımlar dizisi.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Algorithm"
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 3,
+    "tanim": "Ağdaki bir kaynağın protokol, alan adı ve yol bilgilerini içeren web adresi.",
+    "ornek": "MDN sözlüğüne girerken adres çubuğundaki developer.mozilla.org/en-US/docs/Glossary ifadesi."
   },
   {
     "id": 5,
-    "terim": "Cache",
-    "kategori": "Performans / Ağ",
-    "ozet": "Sık kullanılan verilerin sonraki isteklerde daha hızlı sunulabilmesi için geçici olarak saklandığı bellek veya önbellek katmanı.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Cache"
+    "terim": "Önbellek",
+    "ingilizce": "Cache",
+    "hafta": 3,
+    "tanim": "Tekrar kullanılabilecek verileri baştan indirmemek için geçici olarak yakın yerde tutma yöntemi.",
+    "ornek": "Wappalyzer'da Varnish ve Fastly görünmesi içeriklerin hız için önbellek katmanından beslendiğini gösteriyor."
   },
   {
     "id": 6,
-    "terim": "CDN",
-    "kategori": "Ağ / Altyapı",
-    "ozet": "Web içeriklerini kullanıcıya coğrafi olarak en yakın sunuculardan ulaştırarak gecikmeyi ve yükü azaltan dağıtık sunucu ağı.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/CDN"
+    "terim": "Git",
+    "ingilizce": "Git Version Control System",
+    "hafta": 4,
+    "tanim": "Dosyalardaki değişiklikleri adım adım kaydedip sürümler arasında takip yapmayı sağlayan araç.",
+    "ornek": "Dosyada yanlış bir düzenleme yapıldığında önceki commit kayıtlarına bakıp durumu takip edebilmek."
   },
   {
     "id": 7,
-    "terim": "Cookie",
-    "kategori": "HTTP / Tarayıcı",
-    "ozet": "Sunucu tarafından tarayıcıya gönderilen ve sonraki isteklerde oturum veya kullanıcı tercihlerini taşımak için tutulan küçük veri parçası.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Cookie"
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin dosyalarının ve sürüm geçmişinin tutulduğu ana çalışma alanı.",
+    "ornek": "GitHub'da açtığım bmh231-sozluk alanı kavramlar.json ve diğer ödev dosyalarını topladığım yer."
   },
   {
     "id": 8,
-    "terim": "DOM",
-    "kategori": "HTML / Tarayıcı",
-    "ozet": "HTML belgesinin tarayıcı içinde düğümlerden oluşan nesne ağaç modeli; JavaScript ile sayfa yapısına ve içeriğine erişip değişiklik yapmayı sağlar.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/DOM"
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Yapılan değişiklikleri kısa bir açıklamayla birlikte projenin geçmişine kaydetme işlemi.",
+    "ornek": "Dosyayı düzenleyip Commit changes dediğimde o anki hâlinin depo geçmişine işlenmesi."
   },
   {
     "id": 9,
-    "terim": "Fetch",
-    "kategori": "Web API / Ağ",
-    "ozet": "Ağ üzerinden kaynak veya veri istemek için kullanılan, Promise tabanlı modern tarayıcı API'si.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Fetch"
+    "terim": "GitHub Pages",
+    "ingilizce": "GitHub Pages",
+    "hafta": 4,
+    "tanim": "GitHub deposundaki statik web dosyalarını bir web adresi üzerinden yayına alma hizmeti.",
+    "ornek": "Depo ayarlarındaki Pages bölümünden yayın ayarı yapıldığında sitenin tarayıcıdan açılabilir hâle gelmesi."
   },
   {
     "id": 10,
-    "terim": "HTTP",
-    "kategori": "Ağ Protokolü",
-    "ozet": "Tarayıcı ile sunucu arasında web sayfalarının ve kaynaklarının istek-yanıt modeliyle iletilmesini sağlayan uygulama katmanı protokolü.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/HTTP"
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfa bölümlerini sadece görünüm için değil, taşıdığı göreve uygun etiketlerle işaretleme biçimi.",
+    "ornek": "MDN'de header, nav, main ve footer varken article aramasında eşleşme çıkmaması."
   },
   {
     "id": 11,
-    "terim": "JSON",
-    "kategori": "Veri Formatı",
-    "ozet": "Anahtar-değer çiftleri ve dizilerle kurgulanan, okunması kolay ve sistemler arası veri alışverişinde yaygın kullanılan metin tabanlı veri biçimi.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/JSON"
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Kutuları tek bir eksende hizalayıp yer kalmayınca alt satıra geçirmeyi sağlayan CSS düzeni.",
+    "ornek": "Arama kutusu ve hafta düğmelerini tek satırda dizip dar alanda alt satıra taşıma mantığı."
   },
   {
     "id": 12,
-    "terim": "Latency",
-    "kategori": "Ağ / Performans",
-    "ozet": "Bir ağ isteğinin kaynaktan çıkıp hedefe ulaşması ve yanıtın geri dönmesi arasında geçen zaman gecikmesi.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Latency"
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Sayfayı satır ve sütunlardan oluşan iki boyutlu bir ızgara düzeniyle yerleştirme yöntemi.",
+    "ornek": "Kavram kartlarını geniş ekranda çok sütunlu, dar ekranda tek sütunlu dizme düzeni."
   },
   {
     "id": 13,
-    "terim": "PWA",
-    "kategori": "Web Uygulaması",
-    "ozet": "Standart web teknolojileriyle geliştirilen ancak önbellekleme, çevrimdışı erişim ve cihaza yüklenebilme gibi özellikler sunan web uygulaması.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Progressive_web_app"
+    "terim": "Duyarlı Tasarım",
+    "ingilizce": "Responsive Design",
+    "hafta": 5,
+    "tanim": "Sayfanın farklı ekran genişliklerinde taşma ve bozulma olmadan okunabilmesini sağlayan yapı.",
+    "ornek": "Telefon ekranında metinlerin üst üste binmeden ve yatay taşma yapmadan okunabilmesi."
   },
   {
     "id": 14,
-    "terim": "Semantic HTML",
-    "kategori": "HTML / Yapı",
-    "ozet": "İçeriğin yalnızca görünümünü değil, belgedeki anlamını ve görevini ifade eden etiketlerin (header, nav, main, footer gibi) tercih edilmesi.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/Semantics"
+    "terim": "Erişilebilirlik",
+    "ingilizce": "Accessibility",
+    "hafta": 5,
+    "tanim": "Web sayfasının klavye, ekran okuyucu ve okunabilir kontrastla herkesçe kullanılabilir olması.",
+    "ornek": "Form alanına etiket bağlamak veya kontrastı açık tutmak gibi kullanıcıyı kolaylaştıran düzenlemeler."
   },
   {
     "id": 15,
-    "terim": "XHR",
-    "kategori": "Web API / Ağ",
-    "ozet": "Tarayıcı betiklerinden sunucuya sayfa yenilenmeden eşzamansız HTTP istekleri göndermek için kullanılan XMLHttpRequest arayüzü.",
-    "kaynak": "https://developer.mozilla.org/en-US/docs/Glossary/XHR"
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "HTML belgesinin tarayıcı içinde kodla erişilip değiştirilebilen düğüm ağacı temsili.",
+    "ornek": "Elements sekmesinde etiketleri açıp kapatırken sayfa ağacındaki düğümleri görmek."
+  },
+  {
+    "id": 16,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının tıklama veya tuş basma hareketini yakalayıp bağlı kodu çalıştıran yapı.",
+    "ornek": "Sayfadaki bir düğmeye tıklandığında ilgili kodun tetiklenip arayüzü değiştirmesi."
+  },
+  {
+    "id": 17,
+    "terim": "Yerel Depolama",
+    "ingilizce": "Local Storage",
+    "hafta": 6,
+    "tanim": "Küçük verilerin tarayıcıda sayfa kapatılsa bile kalıcı olarak saklandığı alan.",
+    "ornek": "MDN sayfa kaynağında tema tercihini okumak için localStorage.getItem(\"theme\") satırının yer alması."
+  },
+  {
+    "id": 18,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar ve değer çiftleriyle düz metin biçiminde taşıyan yapılandırılmış format.",
+    "ornek": "Network'te whoami isteğinin yanıt başlığında Content-Type olarak application/json görünmesi."
+  },
+  {
+    "id": 19,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch Application Programming Interface",
+    "hafta": 7,
+    "tanim": "Tarayıcıdan ağ üzerinden veri veya kaynak istemek için kullanılan modern arayüz.",
+    "ornek": "Tarayıcıdaki bir betiğin sunucudaki JSON dosyasını çağırıp gelen veriyi işlemesi."
+  },
+  {
+    "id": 20,
+    "terim": "Asenkron İstek",
+    "ingilizce": "Asynchronous Request",
+    "hafta": 7,
+    "tanim": "Yanıt beklenirken kodun ve sayfanın takılıp kalmadan arka planda veri alışverişini sürdürmesi.",
+    "ornek": "Network'te Fetch/XHR filtresinde arka plan isteği giderken sayfanın kilitlenmemesi."
+  },
+  {
+    "id": 21,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Arayüzün bağımsız ve tekrar kullanılabilir küçük parçası.",
+    "ornek": "Wappalyzer'da lit-element görünmesi ve arayüzün ayrı parçalardan kurulması."
+  },
+  {
+    "id": 22,
+    "terim": "Tek Sayfa Uygulaması",
+    "ingilizce": "Single Page Application",
+    "hafta": 9,
+    "tanim": "Her gezinmede yeni HTML belgesi indirmek yerine görünümü dinamik güncelleyen uygulama yaklaşımı.",
+    "ornek": "Menü veya görünüm değişirken sayfanın baştan aşağı tamamen yenilenmemesi."
+  },
+  {
+    "id": 23,
+    "terim": "Arayüz Durumu",
+    "ingilizce": "UI State",
+    "hafta": 9,
+    "tanim": "Arayüzün o an hangi veriyi veya görünümü gösterdiğini belirleyen güncel durum bilgisi.",
+    "ornek": "Arama kutusuna yazı girildiğinde veya bir filtre seçildiğinde ekranın o duruma göre güncellenmesi."
+  },
+  {
+    "id": 24,
+    "terim": "İstemci Taraflı Üretim",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfadaki içeriğin sunucudaki hazır HTML yerine tarayıcıdaki betiklerle oluşturulması.",
+    "ornek": "Sayfa açıldıktan sonra verilerin alınıp arayüz elemanlarının tarayıcıda üretilmesi."
+  },
+  {
+    "id": 25,
+    "terim": "Sunucu Taraflı Üretim",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa içeriğinin istek geldiğinde sunucuda hazırlanıp hazır HTML olarak gönderilmesi.",
+    "ornek": "Sayfa kaynağında metinlerin ilk gelen HTML belgesi içinde doğrudan görünmesi."
   }
 ]
