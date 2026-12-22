@@ -1,71 +1,43 @@
-let kavramlar = [];
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BMH231 Web Programlama dersi kavram sözlüğü: temel ağ, web geliştirme, arayüz ve arka uç kavramları.">
+  <title>BMH231 Kavram Sözlüğü - Fatih Eren Ekinci</title>
+  <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>BMH231 Kavram Sözlüğü</h1>
+    <p>Web programlama dersinde işlenen temel kavramların kısa açıklamaları ve örnekleri.</p>
+    <p>Fatih Eren Ekinci</p>
+  </header>
 
-const durumIletisi = document.createElement("p");
-durumIletisi.id = "durum-iletisi";
+  <section class="filtre-cubugu" aria-label="Arama ve hafta süzgeci">
+    <label for="arama-kutusu">Kavram ara:</label>
+    <input id="arama-kutusu" type="search" placeholder="Terim yazın...">
 
-const anaAlan = document.querySelector("main");
-if (anaAlan && anaAlan.parentNode) {
-  anaAlan.parentNode.insertBefore(durumIletisi, anaAlan);
-}
+    <div>
+      <button type="button">Tümü</button>
+      <button type="button">Hafta 3</button>
+      <button type="button">Hafta 4</button>
+      <button type="button">Hafta 5</button>
+      <button type="button">Hafta 6</button>
+      <button type="button">Hafta 7</button>
+      <button type="button">Hafta 9</button>
+      <button type="button">Hafta 10</button>
+      <button type="button">Hafta 11</button>
+    </div>
+  </section>
 
-function kartlariCiz(liste) {
-  const kapsayici = document.getElementById("kart-listesi");
-  if (!kapsayici) return;
+  <main>
+    <div id="kart-listesi"></div>
+  </main>
 
-  kapsayici.textContent = "";
-
-  for (const kavram of liste) {
-    const kart = document.createElement("article");
-    kart.className = "kart";
-
-    const baslik = document.createElement("h2");
-    baslik.textContent = kavram.terim + " ";
-
-    const ingilizceSpan = document.createElement("span");
-    ingilizceSpan.className = "ingilizce";
-    ingilizceSpan.textContent = kavram.ingilizce;
-    baslik.appendChild(ingilizceSpan);
-
-    const haftaP = document.createElement("p");
-    haftaP.className = "etiket";
-    haftaP.textContent = "Hafta " + kavram.hafta;
-
-    const tanimP = document.createElement("p");
-    tanimP.textContent = kavram.tanim;
-
-    const ornekP = document.createElement("p");
-    ornekP.className = "ornek";
-
-    const ornekEtiket = document.createElement("strong");
-    ornekEtiket.textContent = "Örnek: ";
-
-    ornekP.appendChild(ornekEtiket);
-    ornekP.appendChild(document.createTextNode(kavram.ornek));
-
-    kart.appendChild(baslik);
-    kart.appendChild(haftaP);
-    kart.appendChild(tanimP);
-    kart.appendChild(ornekP);
-
-    kapsayici.appendChild(kart);
-  }
-}
-
-async function kavramlariYukle() {
-  durumIletisi.textContent = "Kavramlar yükleniyor...";
-
-  try {
-    const yanit = await fetch("kavramlar.json");
-    if (!yanit.ok) {
-      throw new Error("HTTP " + yanit.status);
-    }
-    kavramlar = await yanit.json();
-    durumIletisi.textContent = "";
-    kartlariCiz(kavramlar);
-  } catch (hata) {
-    durumIletisi.textContent = "Kavramlar yüklenemedi. Lütfen sayfayı yenileyin.";
-    console.error("Veri çekilemedi:", hata);
-  }
-}
-
-kavramlariYukle();
+  <footer>
+    <p>BMH231 Web Programlama - 16008125051 - 2026</p>
+  </footer>
+</body>
+</html>
