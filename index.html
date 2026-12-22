@@ -1,83 +1,71 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BMH231 Web Programlama dersi kavram sözlüğü: temel ağ, web geliştirme, arayüz ve arka uç kavramları.">
-  <title>BMH231 Kavram Sözlüğü - Fatih Eren Ekinci</title>
-  <link rel="stylesheet" href="stil.css">
-  <script src="betik.js" defer></script>
-</head>
-<body>
-  <header>
-    <h1>BMH231 Kavram Sözlüğü</h1>
-    <p>Web programlama dersinde işlenen temel kavramların kısa açıklamaları ve örnekleri.</p>
-    <p>Fatih Eren Ekinci</p>
-  </header>
+let kavramlar = [];
 
-  <section class="filtre-cubugu" aria-label="Arama ve hafta süzgeci">
-    <label for="arama-kutusu">Kavram ara:</label>
-    <input id="arama-kutusu" type="search" placeholder="Terim yazın...">
+const durumIletisi = document.createElement("p");
+durumIletisi.id = "durum-iletisi";
 
-    <div>
-      <button type="button">Tümü</button>
-      <button type="button">Hafta 3</button>
-      <button type="button">Hafta 4</button>
-      <button type="button">Hafta 5</button>
-      <button type="button">Hafta 6</button>
-      <button type="button">Hafta 7</button>
-      <button type="button">Hafta 9</button>
-      <button type="button">Hafta 10</button>
-      <button type="button">Hafta 11</button>
-    </div>
-  </section>
+const anaAlan = document.querySelector("main");
+if (anaAlan && anaAlan.parentNode) {
+  anaAlan.parentNode.insertBefore(durumIletisi, anaAlan);
+}
 
-  <main>
-    <article class="kart">
-      <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
-      <p class="etiket">Hafta 3</p>
-      <p>Akılda tutulan alan adlarını sunucuların kullandığı IP adreslerine çeviren sistem.</p>
-      <p class="ornek"><strong>Örnek:</strong> Tarayıcıya bozok.edu.tr yazdığımda adresin önce sunucu IP'sine çözümlenmesi bu sistemle çalışıyor.</p>
-    </article>
+function kartlariCiz(liste) {
+  const kapsayici = document.getElementById("kart-listesi");
+  if (!kapsayici) return;
 
-    <article class="kart">
-      <h2>Durum Kodu <span class="ingilizce">HTTP Status Code</span></h2>
-      <p class="etiket">Hafta 3</p>
-      <p>Sunucunun gelen isteğe verdiği cevabın sonucunu gösteren üç haneli sayı.</p>
-      <p class="ornek"><strong>Örnek:</strong> Network sekmesinde whoami isteğinin yanında 200 görünmesi isteğin başarılı döndüğünü gösteriyor.</p>
-    </article>
+  kapsayici.textContent = "";
 
-    <article class="kart">
-      <h2>GitHub Pages <span class="ingilizce">GitHub Pages</span></h2>
-      <p class="etiket">Hafta 4</p>
-      <p>GitHub deposundaki statik web dosyalarını bir web adresi üzerinden yayına alma hizmeti.</p>
-      <p class="ornek"><strong>Örnek:</strong> Depo ayarlarındaki Pages bölümünden yayın ayarı yapıldığında sitenin tarayıcıdan açılabilir hâle gelmesi.</p>
-    </article>
+  for (const kavram of liste) {
+    const kart = document.createElement("article");
+    kart.className = "kart";
 
-    <article class="kart">
-      <h2>Semantik HTML <span class="ingilizce">Semantic HTML</span></h2>
-      <p class="etiket">Hafta 5</p>
-      <p>Sayfa bölümlerini sadece görünüm için değil, taşıdığı göreve uygun etiketlerle işaretleme biçimi.</p>
-      <p class="ornek"><strong>Örnek:</strong> MDN'de header, nav, main ve footer varken article aramasında eşleşme çıkmaması.</p>
-    </article>
+    const baslik = document.createElement("h2");
+    baslik.textContent = kavram.terim + " ";
 
-    <article class="kart">
-      <h2>İstemci Taraflı Üretim <span class="ingilizce">Client-Side Rendering</span></h2>
-      <p class="etiket">Hafta 10</p>
-      <p>Sayfadaki içeriğin sunucudaki hazır HTML yerine tarayıcıdaki betiklerle oluşturulması.</p>
-      <p class="ornek"><strong>Örnek:</strong> Sayfa açıldıktan sonra verilerin alınıp arayüz elemanlarının tarayıcıda üretilmesi.</p>
-    </article>
+    const ingilizceSpan = document.createElement("span");
+    ingilizceSpan.className = "ingilizce";
+    ingilizceSpan.textContent = kavram.ingilizce;
+    baslik.appendChild(ingilizceSpan);
 
-    <article class="kart">
-      <h2>REST API <span class="ingilizce">Representational State Transfer API</span></h2>
-      <p class="etiket">Hafta 11</p>
-      <p>İstemcinin sunucudaki verilere HTTP istekleriyle standart biçimde erişip işlem yapmasını sağlayan arayüz.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir web sayfasının kullanıcı listesini çekmek için sunucuya GET isteği atması.</p>
-    </article>
-  </main>
+    const haftaP = document.createElement("p");
+    haftaP.className = "etiket";
+    haftaP.textContent = "Hafta " + kavram.hafta;
 
-  <footer>
-    <p>BMH231 Web Programlama - 16008125051 - 2026</p>
-  </footer>
-</body>
-</html>
+    const tanimP = document.createElement("p");
+    tanimP.textContent = kavram.tanim;
+
+    const ornekP = document.createElement("p");
+    ornekP.className = "ornek";
+
+    const ornekEtiket = document.createElement("strong");
+    ornekEtiket.textContent = "Örnek: ";
+
+    ornekP.appendChild(ornekEtiket);
+    ornekP.appendChild(document.createTextNode(kavram.ornek));
+
+    kart.appendChild(baslik);
+    kart.appendChild(haftaP);
+    kart.appendChild(tanimP);
+    kart.appendChild(ornekP);
+
+    kapsayici.appendChild(kart);
+  }
+}
+
+async function kavramlariYukle() {
+  durumIletisi.textContent = "Kavramlar yükleniyor...";
+
+  try {
+    const yanit = await fetch("kavramlar.json");
+    if (!yanit.ok) {
+      throw new Error("HTTP " + yanit.status);
+    }
+    kavramlar = await yanit.json();
+    durumIletisi.textContent = "";
+    kartlariCiz(kavramlar);
+  } catch (hata) {
+    durumIletisi.textContent = "Kavramlar yüklenemedi. Lütfen sayfayı yenileyin.";
+    console.error("Veri çekilemedi:", hata);
+  }
+}
+
+kavramlariYukle();
