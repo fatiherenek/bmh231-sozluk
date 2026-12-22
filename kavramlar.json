@@ -214,5 +214,29 @@
     "hafta": 11,
     "tanim": "Veritabanı işlemleri, yetkilendirme ve iş kurallarının kullanıcının göremediği arka planda çalışması.",
     "ornek": "Giriş formundan gelen bilgilerin sunucuda kontrol edilip onaylandıktan sonra sayfanın açılması."
+  },
+  {
+    "id": 28,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların derleme (build) aşamasında önceden statik HTML dosyaları olarak üretilip sunucudan veya CDN üzerinden doğrudan sunulmasıdır.",
+    "ornek": "Değişimi seyrek olan kavram sözlüğü veya dokümantasyon sayfalarının her istekte yeniden üretilmeden hazır HTML olarak dönmesi."
+  },
+  {
+    "id": 29,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanındaki tablo ve satırları uygulama kodundaki nesnelerle eşleyerek sorgu ve kayıt işlemlerini nesne üzerinden yönetmeyi sağlayan katmandır.",
+    "ornek": "Ham SQL yerine model nesnesi üzerinden kullanıcı kaydı oluşturma veya güncelleme; arka planda SQL sorgularının üretilmesi."
+  },
+  {
+    "id": 30,
+    "terim": "SQL Enjeksiyonu",
+    "ingilizce": "SQL Injection",
+    "hafta": 12,
+    "tanim": "Kullanıcıdan gelen doğrulanmamış girdinin doğrudan SQL sorgusuna birleştirilmesiyle veritabanı komutlarının değiştirilebilmesine yol açan güvenlik açığıdır.",
+    "ornek": "Giriş formunda parametreli sorgu yerine metin birleştirme yapıldığında girdinin tablo okuma veya silme komutu gibi çalışması."
   }
 ]
