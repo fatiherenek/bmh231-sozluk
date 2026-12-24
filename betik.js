@@ -8,7 +8,26 @@ if (anaAlan && anaAlan.parentNode) {
   anaAlan.parentNode.insertBefore(durumIletisi, anaAlan);
 }
 const aramaKutusu = document.getElementById("arama-kutusu");
-aramaKutusu.addEventListener("input", () => { console.log(aramaKutusu.value); });
+
+function listeyiGuncelle() {
+  const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
+
+  const bulunanlar = kavramlar.filter(function (kavram) {
+    const terim = kavram.terim.toLocaleLowerCase("tr");
+    const tanim = kavram.tanim.toLocaleLowerCase("tr");
+    return terim.includes(aranan) || tanim.includes(aranan);
+  });
+
+  kartlariCiz(bulunanlar);
+
+  if (bulunanlar.length === 0) {
+    durumIletisi.textContent = "Aramanıza uygun kavram yok.";
+  } else {
+    durumIletisi.textContent = bulunanlar.length + " kavram gösteriliyor";
+  }
+}
+
+aramaKutusu.addEventListener("input", listeyiGuncelle);
 
 function kartlariCiz(liste) {
   const kapsayici = document.getElementById("kart-listesi");
@@ -62,8 +81,7 @@ async function kavramlariYukle() {
       throw new Error("HTTP " + yanit.status);
     }
     kavramlar = await yanit.json();
-    durumIletisi.textContent = "";
-    kartlariCiz(kavramlar);
+    listeyiGuncelle();
   } catch (hata) {
     durumIletisi.textContent = "Kavramlar yüklenemedi. Lütfen sayfayı yenileyin.";
     console.error("Veri çekilemedi:", hata);
