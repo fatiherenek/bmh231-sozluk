@@ -114,3 +114,22 @@ footer {
   font-size: 14px;
   color: #4a2e1b;
 }
+.filtre-cubugu button.secili {
+  background-color: #6b4c35;
+  color: #fffaf3;
+  border-color: #6b4c35;
+}
+.filtre-cubugu button:hover {
+  background-color: #d8c2a8;
+  border-color: #7c5c43;
+}
+
+.filtre-cubugu button:focus-visible,
+.filtre-cubugu input[type="search"]:focus-visible {
+  outline: 2px solid #4a2e1b;
+  outline-offset: 2px;
+}
+
+.filtre-cubugu button.secili:hover {
+  background-color: #563c29;
+}
