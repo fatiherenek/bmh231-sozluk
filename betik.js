@@ -11,6 +11,7 @@ if (anaAlan && anaAlan.parentNode) {
 
 const aramaKutusu = document.getElementById("arama-kutusu");
 const filtreDugmeleri = document.querySelectorAll(".filtre-cubugu button");
+const siralamaSecimi = document.getElementById("siralama-secimi");
 
 function listeyiGuncelle() {
   const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
@@ -25,6 +26,25 @@ function listeyiGuncelle() {
     return haftaUyuyor && aramaUyuyor;
   });
 
+  const siralama = siralamaSecimi.value;
+  if (siralama === "az") {
+    bulunanlar.sort(function (a, b) {
+      return a.terim.localeCompare(b.terim, "tr");
+    });
+  } else if (siralama === "za") {
+    bulunanlar.sort(function (a, b) {
+      return b.terim.localeCompare(a.terim, "tr");
+    });
+  } else if (siralama === "hafta-artan") {
+    bulunanlar.sort(function (a, b) {
+      return a.hafta - b.hafta;
+    });
+  } else if (siralama === "hafta-azalan") {
+    bulunanlar.sort(function (a, b) {
+      return b.hafta - a.hafta;
+    });
+  }
+
   kartlariCiz(bulunanlar);
 
   if (bulunanlar.length === 0) {
@@ -35,6 +55,7 @@ function listeyiGuncelle() {
 }
 
 aramaKutusu.addEventListener("input", listeyiGuncelle);
+siralamaSecimi.addEventListener("change", listeyiGuncelle);
 
 for (const dugme of filtreDugmeleri) {
   dugme.addEventListener("click", function () {
