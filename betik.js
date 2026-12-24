@@ -7,6 +7,8 @@ const anaAlan = document.querySelector("main");
 if (anaAlan && anaAlan.parentNode) {
   anaAlan.parentNode.insertBefore(durumIletisi, anaAlan);
 }
+const aramaKutusu = document.getElementById("arama-kutusu");
+aramaKutusu.addEventListener("input", () => { console.log(aramaKutusu.value); });
 
 function kartlariCiz(liste) {
   const kapsayici = document.getElementById("kart-listesi");
