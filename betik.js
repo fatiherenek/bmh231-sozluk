@@ -1,4 +1,5 @@
 let kavramlar = [];
+let seciliHafta = "tumu";
 
 const durumIletisi = document.createElement("p");
 durumIletisi.id = "durum-iletisi";
@@ -7,15 +8,21 @@ const anaAlan = document.querySelector("main");
 if (anaAlan && anaAlan.parentNode) {
   anaAlan.parentNode.insertBefore(durumIletisi, anaAlan);
 }
+
 const aramaKutusu = document.getElementById("arama-kutusu");
+const filtreDugmeleri = document.querySelectorAll(".filtre-cubugu button");
 
 function listeyiGuncelle() {
   const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
 
   const bulunanlar = kavramlar.filter(function (kavram) {
+    const haftaUyuyor = seciliHafta === "tumu" || kavram.hafta === seciliHafta;
+
     const terim = kavram.terim.toLocaleLowerCase("tr");
     const tanim = kavram.tanim.toLocaleLowerCase("tr");
-    return terim.includes(aranan) || tanim.includes(aranan);
+    const aramaUyuyor = terim.includes(aranan) || tanim.includes(aranan);
+
+    return haftaUyuyor && aramaUyuyor;
   });
 
   kartlariCiz(bulunanlar);
@@ -28,6 +35,26 @@ function listeyiGuncelle() {
 }
 
 aramaKutusu.addEventListener("input", listeyiGuncelle);
+
+for (const dugme of filtreDugmeleri) {
+  dugme.addEventListener("click", function () {
+    for (const d of filtreDugmeleri) {
+      d.classList.remove("secili");
+    }
+    dugme.classList.add("secili");
+
+    const metin = dugme.textContent.trim();
+    if (metin === "Tümü") {
+      seciliHafta = "tumu";
+    } else if (metin.startsWith("Hafta ")) {
+      seciliHafta = Number(metin.replace("Hafta ", ""));
+    } else {
+      return;
+    }
+
+    listeyiGuncelle();
+  });
+}
 
 function kartlariCiz(liste) {
   const kapsayici = document.getElementById("kart-listesi");
